@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.gta.mobile"
+    compileSdk 23
+
+    defaultConfig {
+        applicationId "com.gta.mobile"
+        minSdk 16
+        targetSdk 23
+        versionCode 718
+        versionName "7.18"
+    }
+}
