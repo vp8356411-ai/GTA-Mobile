@@ -4,7 +4,7 @@
     android:versionCode="718"
     android:versionName="7.18">
 
-    <uses-sdk android:minSdkVersion="16" android:targetSdkVersion="23" />
+    <uses-sdk android:minSdkVersion="22" android:targetSdkVersion="22" />
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
